@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# MacOS files
+.DS_Store
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Installed dependencies
+pip-wheel-metadata/
+
+# Model output
+models/
+
+# Logs
+*.log
+
+# VS Code workspace settings
+.vscode/
